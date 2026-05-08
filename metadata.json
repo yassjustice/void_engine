@@ -1,0 +1,8 @@
+{
+  "name": "NEON_MARKET",
+  "description": "A dual-sided marketplace with a Tech-Noir aesthetic. Buyers explore a premium e-commerce feed, while sellers use an AI-powered studio to enhance product shots and generate high-impact sales campaigns.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
